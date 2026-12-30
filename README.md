@@ -1,6 +1,6 @@
 # Midnight Blue Theme
 
-[![Build Status](https://www.travis-ci.org/home-assistant-community-themes/midnight-blue.svg?branch=master)](https://www.travis-ci.org/home-assistant-community-themes/midnight-blue)
+[![Lint](https://github.com/home-assistant-community-themes/midnight-blue/actions/workflows/lint.yml/badge.svg?branch=master)](https://github.com/home-assistant-community-themes/midnight-blue/actions/workflows/lint.yml)
 [![hacs_badge](https://img.shields.io/badge/HACS-Default-orange.svg)](https://github.com/hacs/integration)
 
 <a href="https://www.buymeacoffee.com/maartenpaauw" target="_blank"><img src="https://www.buymeacoffee.com/assets/img/custom_images/orange_img.png" alt="Buy Me A Coffee" style="height: auto !important;width: auto !important;" ></a>
